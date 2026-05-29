@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dominó </title>
+<link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+
+<!-- MENÚ -->
+<div id="menu" class="overlay">
+    <div class="menu-box">
+        <h1>🎲 DOMINÓ </h1>
+
+        <button onclick="iniciarPartida('clasico')">Clásico</button>
+        <button onclick="iniciarPartida('rapido')">Rápido</button>
+        <button onclick="iniciarPartida('torneo')">Torneo</button>
+        <button onclick="iniciarPartida('supervivencia')">Supervivencia</button>
+        <button onclick="mostrarReglas()">📖 Reglas</button>
+    </div>
+</div>
+
+<!-- REGLAS -->
+<div id="reglas" class="overlay oculto">
+    <div class="menu-box">
+        <h2>📖 Reglas</h2>
+        <p>• Gana quien se quede sin fichas</p>
+        <p>• Los CPUs juegan solos</p>
+        <p>• Primera ficha vertical</p>
+        <button onclick="cerrarReglas()">Volver</button>
+    </div>
+</div>
+
+<div class="game-container">
+
+    <div class="cpu top">🤖 CPU 1</div>
+    <div class="cpu left">🤖 CPU 2</div>
+    <div class="cpu right">🤖 CPU 3</div>
+
+    <div id="mesa"></div>
+
+    <div id="jugador"></div>
+
+    <div class="controls">
+        <button onclick="robarFicha()">Robar</button>
+        <button onclick="pasarTurno()">Pasar</button>
+    </div>
+
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html>
